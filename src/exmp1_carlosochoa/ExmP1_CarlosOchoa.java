@@ -28,6 +28,26 @@ public class ExmP1_CarlosOchoa {
            case 1:
                conversionBinDec();
                break;
+           case 2:
+               System.out.println("Ingrese su cadena principal: ");
+               String cadenaPrincipal = scanner.nextLine();
+               
+               String hola = scanner.nextLine();
+        
+               System.out.println("Ingrese la subcadena a buscar: ");
+               String subCadena = scanner.nextLine();
+
+               boolean resultado = miContains(cadenaPrincipal, subCadena);
+
+               if(resultado == true){
+                    System.out.println("la cadena principal si contiene la subcadena");
+               }else{
+                    System.out.println("la cadena principal no contiene la subcadena");
+                }
+               break;
+           case 3:
+               
+               
        }
     }//fin del main
     public static void conversionBinDec(){
@@ -35,5 +55,15 @@ public class ExmP1_CarlosOchoa {
         System.out.println("Ingrese una cadena binaria de 8 caracteres:");
         int cadena = scanner.nextInt();
         System.out.println("Binario: " + cadena + "---> Decimal: 15");
+    }
+    public static boolean miContains(String cadenaPrincipal, String subCadena){
+        if(cadenaPrincipal.contains(subCadena)){
+            System.out.println("igual");
+            return true;
+        }else{
+            System.out.println("no igual");
+            return false;
+        }
+        
     }
 }//fin de la clase
